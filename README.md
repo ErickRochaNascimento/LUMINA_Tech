@@ -1,47 +1,51 @@
-# 💡 LUMINA Tech - E-commerce de Eletrônicos
+# LUMINA Tech — E-commerce de Eletrônicos
 
 A **LUMINA Tech** é uma plataforma moderna de e-commerce especializada em eletrônicos, desenvolvida com **Angular 19** e integrada à API pública **DummyJSON**. O projeto foi criado como uma solução completa para demonstrar as melhores práticas de desenvolvimento web moderno.
 
----
+> **Demo / site:** https://erickrochanascimento.github.io/HTMLCSS-SPRINT4/
 
-## 🚀 Sobre o Projeto
+## Sobre
 
 O projeto foca em oferecer uma experiência de compra intuitiva e segura, utilizando uma arquitetura modular e escalável. A plataforma permite que os usuários naveguem por catálogos, realizem buscas avançadas e acompanhem estatísticas através de um dashboard administrativo robusto.
 
-### Diferenciais Técnicos:
-- **Arquitetura Modular:** Organização limpa e eficiente dos componentes.
-- **Gerenciamento de Estado:** Controle fluido dos dados da aplicação.
-- **Segurança:** Proteção de rotas administrativas e controle de sessão.
-- **Visualização de Dados:** Gráficos interativos para análise de vendas.
+### Diferenciais técnicos
 
----
+- **Arquitetura Modular:** organização limpa e eficiente dos componentes.
+- **Gerenciamento de Estado:** controle fluido dos dados da aplicação.
+- **Segurança:** proteção de rotas administrativas e controle de sessão.
+- **Visualização de Dados:** gráficos interativos para análise de vendas.
 
-## ✨ Funcionalidades Principais
+## Funcionalidades
 
-### 🛍️ Catálogo de Produtos
+### Catálogo de Produtos
+
 Navegação completa por categorias como smartphones, laptops e tablets. Inclui filtros por marca (Samsung, Apple) e um sistema de busca em tempo real integrado à API DummyJSON.
 
-### 🔐 Autenticação e Cadastro
+### Autenticação e Cadastro
+
 Sistema completo de login e cadastro com persistência em `LocalStorage`, validação de credenciais e controle rigoroso de sessão.
 
-### 📦 Painel de Pedidos
+### Painel de Pedidos
+
 Área exclusiva "Meus Pedidos" para usuários autenticados, permitindo a visualização do histórico de compras com detalhes de produtos, preços e datas.
 
-### 📊 Dashboard Administrativo
+### Dashboard Administrativo
+
 Painel de vendas avançado com gráficos interativos via **Chart.js**, exibindo:
+
 - Receita total.
 - Produtos mais vendidos.
 - Análise detalhada por categoria e marca.
 
-### 🛡️ Controle de Acesso
+### Controle de Acesso
+
 Implementação de **Route Guards (AdminGuard)** para proteger áreas sensíveis, garantindo que apenas administradores autorizados (`admin@email.com`) acessem o dashboard.
 
-### 📱 Design Responsivo
+### Design Responsivo
+
 Interface adaptável para qualquer dispositivo, utilizando componentes reutilizáveis como Header, Footer e Cards de Produto.
 
----
-
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias
 
 | Tecnologia | Descrição |
 | :--- | :--- |
@@ -52,15 +56,28 @@ Interface adaptável para qualquer dispositivo, utilizando componentes reutiliz�
 | **Chart.js** | Biblioteca para criação de gráficos dinâmicos. |
 | **DummyJSON** | API externa para consumo de dados reais de produtos. |
 
----
+## Pré-requisitos
 
-## 🚀 Como Visualizar o Projeto
+- Node.js 20+ e npm
+- Angular CLI 19
 
-🌐Acesse em: https://erickrochanascimento.github.io/HTMLCSS-SPRINT4/
+## Como rodar / visualizar
 
----
+Para visualizar a versão publicada, acesse: https://erickrochanascimento.github.io/HTMLCSS-SPRINT4/
 
-## 🧑‍💻 Autor
+Para rodar localmente:
 
-**Erick Rocha Nascimento**  
-🔗 [LinkedIn](https://www.linkedin.com/in/erickrochanascimento) | [GitHub](https://github.com/ErickRochaNascimento)
+```bash
+git clone https://github.com/ErickRochaNascimento/LUMINA_Tech.git
+cd LUMINA_Tech
+npm install
+ng serve
+```
+
+Depois, acesse `http://localhost:4200` no navegador.
+
+## Autor
+
+**Erick Rocha Luciano Nascimento** — Análise e Desenvolvimento de Sistemas (IFBA)
+- GitHub: https://github.com/ErickRochaNascimento
+- LinkedIn: https://www.linkedin.com/in/erickrochanascimento
