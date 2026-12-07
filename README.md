@@ -2,7 +2,7 @@
 
 A **LUMINA Tech** é uma plataforma moderna de e-commerce especializada em eletrônicos, desenvolvida com **Angular 19** e integrada à API pública **DummyJSON**. O projeto foi criado como uma solução completa para demonstrar as melhores práticas de desenvolvimento web moderno.
 
-> **Demo / site:** https://erickrochanascimento.github.io/HTMLCSS-SPRINT4/
+> **Demo / site:** https://luminatech.vercel.app/
 
 ## Sobre
 
@@ -63,7 +63,7 @@ Interface adaptável para qualquer dispositivo, utilizando componentes reutiliz�
 
 ## Como rodar / visualizar
 
-Para visualizar a versão publicada, acesse: https://erickrochanascimento.github.io/HTMLCSS-SPRINT4/
+Para visualizar a versão publicada, acesse: https://luminatech.vercel.app/
 
 Para rodar localmente:
 
